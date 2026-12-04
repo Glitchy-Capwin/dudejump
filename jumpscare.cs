@@ -12,7 +12,7 @@ namespace dudejump
         {
             contadorFrames++;
 
-            if (contadorFrames >= 360)
+            if (contadorFrames >= 60)
             {
                 contadorFrames = 0;
 
